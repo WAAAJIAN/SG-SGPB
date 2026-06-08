@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# KiCad lock files
+*.lck
+
+# IDE history
+.history/
+
+# Hidden step file (duplicate of SGPB.step)
+.step
