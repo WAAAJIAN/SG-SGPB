@@ -12,7 +12,7 @@ The **SG-SGPB** (SpiderGwen Power Board) is the centralised power supply for the
 - **3× motor rails** (+7V4A / +7V4B / +7V4C) — one per group of 6 ST3215-7.4V servos
 - **2× logic rails** (+5V and +3.3V) — for the ESP32-S3-WROOM-1U and Raspberry Pi on the SGMB
 
-The board connects to the **SG-SGMB** (MotherBoard) via a 6-pin connector (J1) and draws battery power through a 2-pin connector (J2).
+The board connects to the **[SG-SGMB](https://github.com/WAAAJIAN/SG-SGMB)** (MotherBoard) via a 6-pin connector (J1) and draws battery power through a 2-pin connector (J2).
 
 ---
 
@@ -88,9 +88,9 @@ The SGPB is a single-sheet design.
 
 ## Related Boards
 
-| Board | Location | Function |
+| Board | Repo | Function |
 |---|---|---|
-| SG-SGMB | `SG-SGMB/` | MotherBoard — ESP32-S3 motor controller and RPi interface |
+| SG-SGMB | [WAAAJIAN/SG-SGMB](https://github.com/WAAAJIAN/SG-SGMB) | MotherBoard — ESP32-S3 motor controller and RPi interface |
 | SG-RPi | — | Raspberry Pi gait controller (software) |
 
 ---
