@@ -54,10 +54,19 @@ All regulators share a common `EN_REG` enable line driven by a resistor divider 
 
 | Resistor | Value | Position |
 |---|---|---|
-| R19 | 374kΩ | Upper (VBAT → EN_REG) |
-| R20 | 100kΩ | Lower (EN_REG → GND) |
+| R8 | 13.3kΩ | Upper (VBAT → EN_REG) |
+| R9 | 2.49kΩ | Lower (EN_REG → GND) |
 
-This sets the lockout threshold at approximately **6.5V**. When +VBAT drops below this level, EN_REG falls below the regulators' enable threshold and all outputs shut off, protecting the 2S LiPo from over-discharge.
+With typical datasheet values, the outputs shut off when +VBAT falls to about **6.5V** and turn back on when it rises above about **7.4V**. This protects the 2S LiPo from over-discharge, and the gap stops the rails from cycling when the battery voltage recovers after the load is removed.
+
+Each TPS56836 also sources current out of its EN pin: 1µA when off, and 3µA more once enabled. Five regulators share this divider, so the total is 5µA when off and 20µA when on, and the resistors must be small enough for that current not to hold EN_REG high:
+
+```
+V_start = 1.18V × (1 + R8/R9) − 5µA  × R8 ≈ 7.4V
+V_stop  = 1.07V × (1 + R8/R9) − 20µA × R8 ≈ 6.5V
+```
+
+The divider draws about 0.4–0.5mA from the battery, including after the outputs shut off, so disconnect the battery for storage. The calculation is in [DESIGN_REPORT.md](DESIGN_REPORT.md); the board has not been built, so the thresholds are untested.
 
 ---
 

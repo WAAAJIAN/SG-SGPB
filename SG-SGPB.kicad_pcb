@@ -1628,7 +1628,7 @@
 				)
 			)
 		)
-		(property "Value" "374kΩ"
+		(property "Value" "13.3kΩ"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "9ba581cd-b22d-4501-8632-2948ab8bd2ac")
@@ -1650,7 +1650,7 @@
 				)
 			)
 		)
-		(property "Description" "RMCF0603FT374K"
+		(property "Description" "RMCF0603FT13K3"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12198,7 +12198,7 @@
 				)
 			)
 		)
-		(property "Value" "100kΩ"
+		(property "Value" "2.49kΩ"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "d5d7e211-d555-4e0c-bd5c-03a2e3751a33")
@@ -12220,7 +12220,7 @@
 				)
 			)
 		)
-		(property "Description" "RMCF0603FT100K"
+		(property "Description" "RMCF0603FT2K49"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
